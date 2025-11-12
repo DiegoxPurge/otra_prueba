@@ -308,9 +308,14 @@ public static double area(double r){
 
 
 public static void ej6(){
-int i;
+    System.out.println("introduce un numero");
+    int n1 = utils.validaInt();
+    int suma = 0;
+    for (int i = 0; i < n1; i++) {
+        suma += i;
 
-i= 100;
+        System.out.println(suma);
+    }
 }
 
 public static void ej7(){
