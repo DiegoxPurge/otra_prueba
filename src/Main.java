@@ -304,9 +304,6 @@ public static double area(double r){
 
 
 
-
-
-
 public static void ej6(){
     System.out.println("introduce un numero");
     int n1 = utils.validaInt();
