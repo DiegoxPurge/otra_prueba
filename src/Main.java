@@ -310,7 +310,9 @@ public static double area(double r){
 public static void ej6(){
 int i;
 
-i= 100;
+i= 100+100;
+
+    System.out.println(i);
 }
 
 public static void ej7(){
