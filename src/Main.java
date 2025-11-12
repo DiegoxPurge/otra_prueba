@@ -308,7 +308,9 @@ public static double area(double r){
 
 
 public static void ej6(){
+int i;
 
+i= 100;
 }
 
 public static void ej7(){
